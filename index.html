@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>A7R!</title>
+</head>
+<body>
+  <h1>
+    A7R
+  </h1>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreetVibe - Premium Store</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome Icons for the cart icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">Street<span>Vibe</span></div>
+        <div class="cart-icon" onclick="toggleCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <h1>Upgrade Your Style</h1>
+        <p>Premium essentials curated for you.</p>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <h2 class="section-title">Our Collection</h2>
+        <div class="product-grid" id="product-container">
+            <!-- JavaScript will insert products here dynamically -->
+        </div>
+    </main>
+
+    <!-- Sidebar Shopping Cart -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <i class="fas fa-times close-btn" onclick="toggleCart()"></i>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <!-- Cart items will appear here -->
+        </div>
+        <div class="cart-footer">
+            <div class="total-price">Total: ₹<span id="cart-total">0</span></div>
+            <button class="checkout-btn" onclick="openCheckout()">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal-overlay" id="checkout-modal">
+        <div class="modal">
+            <h3>Complete Your Order</h3>
+            <p>Please enter your address and your details</p>
+            <form id="checkout-form" onsubmit="sendWhatsAppOrder(event)">
+                <input type="text" id="customer-name" placeholder="Your Full Name" required>
+                <input type="text" id="customer-address" placeholder="Delivery Address" required>
+                <button type="submit" class="place-order-btn">Order via WhatsApp</button>
+            </form>
+            <button class="close-modal-btn" onclick="closeCheckout()">Cancel</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
